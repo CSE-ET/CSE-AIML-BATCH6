@@ -1,0 +1,53 @@
+[0.745s] Invoking command in '/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_teleop:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_example:/home/anil/Desktop/turtlebot3_ws/install/pose_logger:/home/anil/gazebo_ws/install/diffrential_drive_robot_version1_description:/home/anil/ros_ws/install/my_robot_controller:/opt/ros/humble /usr/bin/cmake /home/anil/Downloads/TURTLEBOT3_MODEL/turtlebot3_navigation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2
+[2.209s] -- The C compiler identification is GNU 11.4.0
+[3.841s] -- The CXX compiler identification is GNU 11.4.0
+[3.879s] -- Detecting C compiler ABI info
+[4.219s] -- Detecting C compiler ABI info - done
+[4.234s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.235s] -- Detecting C compile features
+[4.246s] -- Detecting C compile features - done
+[4.253s] -- Detecting CXX compiler ABI info
+[4.458s] -- Detecting CXX compiler ABI info - done
+[4.479s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.480s] -- Detecting CXX compile features
+[4.480s] -- Detecting CXX compile features - done
+[4.589s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.195s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.505s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[6.098s] -- Configuring done
+[6.101s] -- Generating done
+[6.105s] -- Build files have been written to: /home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2
+[6.230s] Invoked command in '/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_teleop:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_example:/home/anil/Desktop/turtlebot3_ws/install/pose_logger:/home/anil/gazebo_ws/install/diffrential_drive_robot_version1_description:/home/anil/ros_ws/install/my_robot_controller:/opt/ros/humble /usr/bin/cmake /home/anil/Downloads/TURTLEBOT3_MODEL/turtlebot3_navigation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2
+[6.231s] Invoking command in '/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_teleop:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_example:/home/anil/Desktop/turtlebot3_ws/install/pose_logger:/home/anil/gazebo_ws/install/diffrential_drive_robot_version1_description:/home/anil/ros_ws/install/my_robot_controller:/opt/ros/humble /usr/bin/cmake --build /home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2 -- -j8 -l8
+[6.293s] Invoked command in '/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_teleop:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_example:/home/anil/Desktop/turtlebot3_ws/install/pose_logger:/home/anil/gazebo_ws/install/diffrential_drive_robot_version1_description:/home/anil/ros_ws/install/my_robot_controller:/opt/ros/humble /usr/bin/cmake --build /home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2 -- -j8 -l8
+[6.310s] Invoking command in '/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_teleop:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_example:/home/anil/Desktop/turtlebot3_ws/install/pose_logger:/home/anil/gazebo_ws/install/diffrential_drive_robot_version1_description:/home/anil/ros_ws/install/my_robot_controller:/opt/ros/humble /usr/bin/cmake --install /home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2
+[6.323s] -- Install configuration: ""
+[6.324s] -- Execute custom install script
+[6.342s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/launch/navigation2.launch.py
+[6.357s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/map/map.pgm
+[6.371s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/map/map.yaml
+[6.387s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/burger.yaml
+[6.403s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/burger_cam.yaml
+[6.420s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/humble/burger.yaml
+[6.434s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/humble/burger_cam.yaml
+[6.448s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/humble/waffle.yaml
+[6.461s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/humble/waffle_pi.yaml
+[6.475s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/waffle.yaml
+[6.490s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/waffle_pi.yaml
+[6.505s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/rviz/tb3_navigation2.rviz
+[6.521s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/ament_index/resource_index/package_run_dependencies/turtlebot3_navigation2
+[6.536s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/ament_index/resource_index/parent_prefix_path/turtlebot3_navigation2
+[6.550s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/environment/ament_prefix_path.sh
+[6.564s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/environment/ament_prefix_path.dsv
+[6.579s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/environment/path.sh
+[6.594s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/environment/path.dsv
+[6.609s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/local_setup.bash
+[6.624s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/local_setup.sh
+[6.638s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/local_setup.zsh
+[6.652s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/local_setup.dsv
+[6.665s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/package.dsv
+[6.680s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/ament_index/resource_index/packages/turtlebot3_navigation2
+[6.694s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/cmake/turtlebot3_navigation2Config.cmake
+[6.708s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/cmake/turtlebot3_navigation2Config-version.cmake
+[6.723s] -- Symlinking: /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_navigation2/share/turtlebot3_navigation2/package.xml
+[6.741s] Invoked command in '/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_teleop:/home/anil/Desktop/turtlebot3_ws/install/turtlebot3_example:/home/anil/Desktop/turtlebot3_ws/install/pose_logger:/home/anil/gazebo_ws/install/diffrential_drive_robot_version1_description:/home/anil/ros_ws/install/my_robot_controller:/opt/ros/humble /usr/bin/cmake --install /home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_navigation2

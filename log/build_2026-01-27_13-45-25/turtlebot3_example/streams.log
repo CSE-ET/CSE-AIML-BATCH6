@@ -1,0 +1,22 @@
+[5.020s] Invoking command in '/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_example': PYTHONPATH=/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_example/build --no-deps symlink_data
+[5.366s] running develop
+[5.625s] running egg_info
+[5.625s] writing turtlebot3_example.egg-info/PKG-INFO
+[5.625s] writing dependency_links to turtlebot3_example.egg-info/dependency_links.txt
+[5.625s] writing entry points to turtlebot3_example.egg-info/entry_points.txt
+[5.626s] writing requirements to turtlebot3_example.egg-info/requires.txt
+[5.626s] writing top-level names to turtlebot3_example.egg-info/top_level.txt
+[5.628s] reading manifest file 'turtlebot3_example.egg-info/SOURCES.txt'
+[5.674s] writing manifest file 'turtlebot3_example.egg-info/SOURCES.txt'
+[5.693s] running build_ext
+[5.693s] Creating /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/python3.10/site-packages/turtlebot3-example.egg-link (link to .)
+[5.704s] Installing turtlebot3_absolute_move script to /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/turtlebot3_example
+[5.704s] Installing turtlebot3_interactive_marker script to /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/turtlebot3_example
+[5.705s] Installing turtlebot3_obstacle_detection script to /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/turtlebot3_example
+[5.705s] Installing turtlebot3_patrol_client script to /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/turtlebot3_example
+[5.705s] Installing turtlebot3_patrol_server script to /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/turtlebot3_example
+[5.705s] Installing turtlebot3_relative_move script to /home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/turtlebot3_example
+[5.706s] 
+[5.706s] Installed /home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_example
+[5.706s] running symlink_data
+[6.418s] Invoked command in '/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_example' returned '0': PYTHONPATH=/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/anil/Downloads/TURTLEBOT3_MODEL/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3_example/build --no-deps symlink_data

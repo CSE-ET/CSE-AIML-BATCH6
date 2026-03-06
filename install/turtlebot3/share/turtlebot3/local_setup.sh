@@ -1,0 +1,1 @@
+/home/anil/Downloads/TURTLEBOT3_MODEL/build/turtlebot3/ament_cmake_environment_hooks/local_setup.sh
